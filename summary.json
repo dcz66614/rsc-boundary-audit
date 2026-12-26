@@ -1,0 +1,482 @@
+{
+ "project": "P117 RscBoundaryAudit",
+ "frame": {
+  "frame_n": 15000,
+  "frame_sha256": "01d5f40f33711f02589d090d650cc39ea1248516127eb07c4cd17f3292fe2f75",
+  "downloads_inversions": 435,
+  "top": {
+   "rank": 1,
+   "name": "pretty-format",
+   "downloads": 1387959276,
+   "latest_release_number": "30.5.1",
+   "latest_release_published_at": "2026-09-01T07:58:05.173000Z",
+   "repository_url": "https://github.com/jestjs/jest",
+   "repo_owner": "jestjs",
+   "maintainers": [
+    "simenb",
+    "aaronabramov",
+    "cpojer"
+   ],
+   "status": null
+  },
+  "rank200": {
+   "rank": 200,
+   "name": "@phosphor-icons/react",
+   "downloads": 37359236,
+   "latest_release_number": "2.1.10",
+   "latest_release_published_at": "2025-05-22T04:43:33.972000Z",
+   "repository_url": "https://github.com/phosphor-icons/react",
+   "repo_owner": "phosphor-icons",
+   "maintainers": [
+    "rektdeckard"
+   ],
+   "status": null
+  },
+  "rank1500": {
+   "rank": 1500,
+   "name": "react-native-fbsdk-next",
+   "downloads": 1340130,
+   "latest_release_number": "13.4.3",
+   "latest_release_published_at": "2026-02-02T15:44:58.233000Z",
+   "repository_url": "https://github.com/thebergamo/react-native-fbsdk-next",
+   "repo_owner": "thebergamo",
+   "maintainers": [
+    "mikehardy",
+    "marcosbergamo"
+   ],
+   "status": null
+  },
+  "rank5000": {
+   "rank": 5000,
+   "name": "@gooddata/sdk-ui-filters",
+   "downloads": 73457,
+   "latest_release_number": "11.74.0",
+   "latest_release_published_at": "2026-12-17T15:05:48.789000Z",
+   "repository_url": "https://github.com/gooddata/gooddata-ui-sdk",
+   "repo_owner": "gooddata",
+   "maintainers": [
+    "mkoldus",
+    "bich.nguyen",
+    "pjiranek"
+   ],
+   "status": null
+  },
+  "last": {
+   "rank": 15000,
+   "name": "dsh-industry-research",
+   "downloads": 7518,
+   "latest_release_number": "0.3.45",
+   "latest_release_published_at": "2026-12-25T12:39:33.164000Z",
+   "repository_url": "https://github.com/PerryLink/dsh-industry-research",
+   "repo_owner": "PerryLink",
+   "maintainers": [
+    "perrylink"
+   ],
+   "status": null
+  },
+  "fetched_utc": "2026-12-26T12:12:26Z"
+ },
+ "pilot": {
+  "n": 480,
+  "buckets": {
+   "no_react_dependency": 64,
+   "eligible": 321,
+   "non_runtime_or_tooling": 58,
+   "no_js_entry": 18,
+   "deprecated_or_no_stable": 10,
+   "fetch_error": 8,
+   "oversize": 1
+  },
+  "eligible": 321,
+  "classes": {
+   "negative": 125,
+   "B1": 52,
+   "A2": 21,
+   "A1": 116,
+   "B2": 7
+  },
+  "a1_raw": 116,
+  "a1_raw_rate": 0.3613707165109034,
+  "a1_ht": {
+   "rate": 0.390931143870125,
+   "se": 0.039501118597473954,
+   "ci95": [
+    0.3135089514190761,
+    0.46835333632117393
+   ],
+   "Y_hat": 3491.666666666667,
+   "X_hat": 8931.666666666668
+  },
+  "a2_ht": {
+   "rate": 0.040679231199850716,
+   "se": 0.014684075233593906,
+   "ci95": [
+    0.011898443742006659,
+    0.06946001865769477
+   ],
+   "Y_hat": 363.33333333333337,
+   "X_hat": 8931.666666666668
+  },
+  "a1_clusters": 95,
+  "loo_min": 0.3690054114573614,
+  "loo_worst_cluster": "@atlaskit",
+  "recent_n": 398,
+  "recent_eligible": 273,
+  "recent_a1_raw": 97,
+  "recent_ht": {
+   "rate": 0.39699450487832233,
+   "se": 0.04335047795346712,
+   "ci95": [
+    0.31202756808952675,
+    0.4819614416671179
+   ],
+   "Y_hat": 2950.0,
+   "X_hat": 7430.833333333333
+  },
+  "unknown": 9,
+  "manski_raw": [
+   0.3515151515151515,
+   0.3787878787878788
+  ],
+  "misplaced": 2,
+  "diag_forwardref_memo_only": 7,
+  "api_counts": {
+   "createContext": 49,
+   "useContext": 50,
+   "useMemo": 62,
+   "useCallback": 66,
+   "useEffect": 80,
+   "useLayoutEffect": 31,
+   "useRef": 69,
+   "useState": 80,
+   "Component": 28,
+   "PureComponent": 8,
+   "useImperativeHandle": 17,
+   "useInsertionEffect": 5,
+   "useSyncExternalStore": 11,
+   "useReducer": 9,
+   "startTransition": 2,
+   "useTransition": 1,
+   "useDeferredValue": 2
+  },
+  "stratum_eligible": {
+   "1": 85,
+   "2": 91,
+   "3": 79,
+   "4": 66
+  },
+  "stratum_a1": {
+   "1": 16,
+   "2": 41,
+   "3": 35,
+   "4": 24
+  },
+  "stratum_n": {
+   "1": 120,
+   "2": 120,
+   "3": 120,
+   "4": 120
+  }
+ },
+ "pilot_gates": {
+  "eligible_240_400": true,
+  "a1_ht_ge_15": true,
+  "ci_lower_ge_10": true,
+  "clusters_ge_40": true,
+  "loo_ge_12": true,
+  "recent_ge_12": true
+ },
+ "pilot_pass": true,
+ "main": {
+  "n": 1000,
+  "buckets": {
+   "no_react_dependency": 171,
+   "eligible": 640,
+   "non_runtime_or_tooling": 91,
+   "no_js_entry": 61,
+   "deprecated_or_no_stable": 20,
+   "fetch_error": 15,
+   "oversize": 2
+  },
+  "eligible": 640,
+  "classes": {
+   "A2": 46,
+   "negative": 261,
+   "B1": 74,
+   "B2": 7,
+   "A1": 252
+  },
+  "a1_raw": 252,
+  "a1_raw_rate": 0.39375,
+  "a1_ht": {
+   "rate": 0.3948188972510457,
+   "se": 0.0247108215553108,
+   "ci95": [
+    0.3463856870026365,
+    0.4432521074994549
+   ],
+   "Y_hat": 3622.891731068106,
+   "X_hat": 9176.084924740797
+  },
+  "a2_ht": {
+   "rate": 0.05774350163685921,
+   "se": 0.011485728349962086,
+   "ci95": [
+    0.03523147407093352,
+    0.08025552920278489
+   ],
+   "Y_hat": 529.8592748717293,
+   "X_hat": 9176.084924740797
+  },
+  "a1_clusters": 192,
+  "loo_min": 0.3724913350885212,
+  "loo_worst_cluster": "@atlaskit",
+  "recent_n": 769,
+  "recent_eligible": 507,
+  "recent_a1_raw": 211,
+  "recent_ht": {
+   "rate": 0.4286309338738952,
+   "se": 0.028408408903508243,
+   "ci95": [
+    0.37295045242301905,
+    0.4843114153247714
+   ],
+   "Y_hat": 3085.5580570990605,
+   "X_hat": 7198.635966873177
+  },
+  "unknown": 17,
+  "manski_raw": [
+   0.3835616438356164,
+   0.4094368340943683
+  ],
+  "misplaced": 5,
+  "diag_forwardref_memo_only": 15,
+  "api_counts": {
+   "useEffect": 180,
+   "useState": 173,
+   "Component": 56,
+   "createContext": 127,
+   "useCallback": 131,
+   "useContext": 123,
+   "useMemo": 139,
+   "useReducer": 29,
+   "useRef": 167,
+   "useImperativeHandle": 40,
+   "useSyncExternalStore": 27,
+   "useLayoutEffect": 73,
+   "PureComponent": 14,
+   "useInsertionEffect": 12,
+   "startTransition": 5,
+   "useDeferredValue": 1,
+   "useOptimistic": 1
+  },
+  "stratum_eligible": {
+   "1": 54,
+   "2": 217,
+   "3": 185,
+   "4": 184
+  },
+  "stratum_a1": {
+   "1": 9,
+   "2": 95,
+   "3": 77,
+   "4": 71
+  },
+  "stratum_n": {
+   "1": 80,
+   "2": 307,
+   "3": 307,
+   "4": 306
+  }
+ },
+ "pooled_descriptive": {
+  "n": 1480,
+  "buckets": {
+   "no_react_dependency": 235,
+   "eligible": 961,
+   "non_runtime_or_tooling": 149,
+   "no_js_entry": 79,
+   "deprecated_or_no_stable": 30,
+   "fetch_error": 23,
+   "oversize": 3
+  },
+  "eligible": 961,
+  "classes": {
+   "negative": 386,
+   "B1": 126,
+   "A2": 67,
+   "A1": 368,
+   "B2": 14
+  },
+  "a1_raw": 368,
+  "a1_raw_rate": 0.3829344432882414,
+  "a1_ht": {
+   "rate": 0.3937928226139297,
+   "se": 0.020669556468875694,
+   "ci95": [
+    0.3532804919349334,
+    0.43430515329292607
+   ],
+   "Y_hat": 3587.131257490297,
+   "X_hat": 9109.183945201261
+  },
+  "a2_ht": {
+   "rate": 0.05284336478086143,
+   "se": 0.009130166258829295,
+   "ci95": [
+    0.03494823891355601,
+    0.07073849064816684
+   ],
+   "Y_hat": 481.3599300722367,
+   "X_hat": 9109.183945201261
+  },
+  "a1_clusters": 268,
+  "loo_min": 0.37157539865607137,
+  "loo_worst_cluster": "@atlaskit",
+  "recent_n": 1167,
+  "recent_eligible": 780,
+  "recent_a1_raw": 308,
+  "recent_ht": {
+   "rate": 0.4193550678762613,
+   "se": 0.023487498889317032,
+   "ci95": [
+    0.37331957005319993,
+    0.4653905656993227
+   ],
+   "Y_hat": 3045.8743719145473,
+   "X_hat": 7263.234917702939
+  },
+  "unknown": 26,
+  "manski_raw": [
+   0.3728470111448835,
+   0.39918946301925023
+  ],
+  "misplaced": 7,
+  "diag_forwardref_memo_only": 22,
+  "api_counts": {
+   "createContext": 176,
+   "useContext": 173,
+   "useMemo": 201,
+   "useCallback": 197,
+   "useEffect": 260,
+   "useLayoutEffect": 104,
+   "useRef": 236,
+   "useState": 253,
+   "Component": 84,
+   "PureComponent": 22,
+   "useImperativeHandle": 57,
+   "useInsertionEffect": 17,
+   "useSyncExternalStore": 38,
+   "useReducer": 38,
+   "startTransition": 7,
+   "useTransition": 1,
+   "useDeferredValue": 3,
+   "useOptimistic": 1
+  },
+  "stratum_eligible": {
+   "1": 139,
+   "2": 308,
+   "3": 264,
+   "4": 250
+  },
+  "stratum_a1": {
+   "1": 25,
+   "2": 136,
+   "3": 112,
+   "4": 95
+  },
+  "stratum_n": {
+   "1": 200,
+   "2": 427,
+   "3": 427,
+   "4": 426
+  }
+ },
+ "revised_r2": {
+  "estimand": "fixed-pilot full-frame: pilot counts fixed, main expands remaining frame N_h-120; conditional remaining-frame as sensitivity",
+  "main_conditional_remaining_frame": {
+   "rate": 0.39639056814294443,
+   "se": 0.02516089499797056,
+   "ci95": [
+    0.34707521394692215,
+    0.4457059223389667
+   ],
+   "Y_hat": 3514.3173234548976,
+   "X_hat": 8865.7945115071
+  },
+  "headline_fixed_pilot_full_frame": {
+   "rate": 0.3951669234473104,
+   "se": 0.02428141340088358,
+   "ci95": [
+    0.3475753531815786,
+    0.4427584937130422
+   ],
+   "Y_hat": 3630.3173234548976,
+   "X_hat": 9186.7945115071
+  },
+  "manski_weighted_fixed_pilot": [
+   0.3733586231282228,
+   0.42854618824333657
+  ],
+  "memo_callback_only_sensitivity_original_weights": {
+   "rate": 0.3796503356297733,
+   "se": 0.024463901846942117,
+   "ci95": [
+    0.3317010880097667,
+    0.42759958324977987
+   ],
+   "Y_hat": 3483.7037214451466,
+   "X_hat": 9176.084924740797
+  },
+  "memo_callback_only_sensitivity_conditional": {
+   "rate": 0.38095623532181716,
+   "se": 0.02490773158693322,
+   "ci95": [
+    0.33213708141142806,
+    0.42977538923220626
+   ],
+   "Y_hat": 3377.479700240574,
+   "X_hat": 8865.7945115071
+  },
+  "recent_fixed_pilot_index_proxy": {
+   "rate": 0.4282416187715759,
+   "se": 0.02788599432389035,
+   "ci95": [
+    0.37358506989675083,
+    0.482898167646401
+   ],
+   "Y_hat": 3090.0199271891165,
+   "X_hat": 7215.599305954738
+  },
+  "diagnostics": {
+   "memo_callback_only_a1_main": 6,
+   "memo_callback_only_a1_pilot": 5,
+   "memo_callback_only_names_main": [
+    "react-to-print",
+    "@tamagui/collapsible",
+    "@servicetitan/log-service",
+    "@graphysdk/theme-shiny",
+    "@backstage-community/plugin-kafka",
+    "@atlaskit/media-image"
+   ],
+   "bfs128_main_eligible": 32,
+   "bfs128_main_classes": {
+    "negative": 12,
+    "A2": 1,
+    "A1": 19
+   },
+   "version_mismatch_main_eligible": 64,
+   "version_mismatch_main_a1": 25,
+   "frame_resort_cross_stratum": 22,
+   "unknown_by_stratum_main": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 16
+   },
+   "unknown_pilot": 9,
+   "unknown_main": 17,
+   "unknown_total": 26
+  }
+ }
+}

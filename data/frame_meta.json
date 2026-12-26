@@ -1,0 +1,76 @@
+{
+ "frame_n": 15000,
+ "frame_sha256": "01d5f40f33711f02589d090d650cc39ea1248516127eb07c4cd17f3292fe2f75",
+ "downloads_inversions": 435,
+ "top": {
+  "rank": 1,
+  "name": "pretty-format",
+  "downloads": 1387959276,
+  "latest_release_number": "30.5.1",
+  "latest_release_published_at": "2026-09-01T07:58:05.173000Z",
+  "repository_url": "https://github.com/jestjs/jest",
+  "repo_owner": "jestjs",
+  "maintainers": [
+   "simenb",
+   "aaronabramov",
+   "cpojer"
+  ],
+  "status": null
+ },
+ "rank200": {
+  "rank": 200,
+  "name": "@phosphor-icons/react",
+  "downloads": 37359236,
+  "latest_release_number": "2.1.10",
+  "latest_release_published_at": "2025-05-22T04:43:33.972000Z",
+  "repository_url": "https://github.com/phosphor-icons/react",
+  "repo_owner": "phosphor-icons",
+  "maintainers": [
+   "rektdeckard"
+  ],
+  "status": null
+ },
+ "rank1500": {
+  "rank": 1500,
+  "name": "react-native-fbsdk-next",
+  "downloads": 1340130,
+  "latest_release_number": "13.4.3",
+  "latest_release_published_at": "2026-02-02T15:44:58.233000Z",
+  "repository_url": "https://github.com/thebergamo/react-native-fbsdk-next",
+  "repo_owner": "thebergamo",
+  "maintainers": [
+   "mikehardy",
+   "marcosbergamo"
+  ],
+  "status": null
+ },
+ "rank5000": {
+  "rank": 5000,
+  "name": "@gooddata/sdk-ui-filters",
+  "downloads": 73457,
+  "latest_release_number": "11.74.0",
+  "latest_release_published_at": "2026-12-17T15:05:48.789000Z",
+  "repository_url": "https://github.com/gooddata/gooddata-ui-sdk",
+  "repo_owner": "gooddata",
+  "maintainers": [
+   "mkoldus",
+   "bich.nguyen",
+   "pjiranek"
+  ],
+  "status": null
+ },
+ "last": {
+  "rank": 15000,
+  "name": "dsh-industry-research",
+  "downloads": 7518,
+  "latest_release_number": "0.3.45",
+  "latest_release_published_at": "2026-12-25T12:39:33.164000Z",
+  "repository_url": "https://github.com/PerryLink/dsh-industry-research",
+  "repo_owner": "PerryLink",
+  "maintainers": [
+   "perrylink"
+  ],
+  "status": null
+ },
+ "fetched_utc": "2026-12-26T12:12:26Z"
+}
